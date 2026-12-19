@@ -1,16 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:38BDF8&height=200&section=header&text=Jiahao%20%28Steven%29%20Ding&fontSize=55&fontColor=ffffff&fontAlignY=45" alt="Jiahao (Steven) Ding" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:38BDF8&height=200&section=header&text=Steven%20Ding&fontSize=55&fontColor=ffffff&fontAlignY=45" alt="Jiahao (Steven) Ding" width="100%"/>
 
 </div>
 
-**Python · Retail analytics · Machine learning**
+**Exploring the intersection of AI and cross-border e-commerce**
 
-[View my portfolio](https://chulo121.github.io/jiahao/) · [Explore my analytics projects](https://github.com/Chulo121/ecommerce-data-analysis)
+[View my portfolio](https://chulo121.github.io/jiahao/)
 
-### E-commerce analytics projects
+### 🛍️ About me
 
-How do shopping patterns vary across stores? Which customers are likely to redeem a coupon? These Python projects explore those questions using retail transactions, campaign data, and product reviews.
+I’m interested in how merchants use data to decide which products to offer in a new market and how to adapt them to local demand. A question I keep coming back to is how AI can help teams make sense of product information and customer feedback across languages.
+
+I’m exploring how AI agents can connect large language models with data analysis tools to automate parts of that work. I’m particularly interested in extracting product attributes from multilingual listings, comparing similar products across marketplaces, and identifying recurring themes in customer reviews.
+
+I use GitHub to document technical experiments and share earlier projects. If you’re working on similar questions, I’d be glad to compare approaches.
+
+### 📂 E-commerce analytics projects
+
+[Browse the project repository](https://github.com/Chulo121/ecommerce-data-analysis)
 
 | Focus | Projects | Methods |
 | --- | --- | --- |
@@ -19,7 +27,7 @@ How do shopping patterns vary across stores? Which customers are likely to redee
 | Review analysis | Customer sentiment in JD.com product reviews | Chinese word segmentation, keyword extraction, and word clouds |
 | Predictive modeling | Coupon redemption on Tmall and consumer spending on Xiaohongshu | Logistic regression, linear regression, and model evaluation |
 
-### Tools
+### 🧰 Tech stack
 
 <p align="left">
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
