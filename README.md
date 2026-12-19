@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:38BDF8&height=200&section=header&text=Steven%20Ding&fontSize=55&fontColor=ffffff&fontAlignY=45" alt="Jiahao (Steven) Ding" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:38BDF8&height=200&section=header&text=Alaric%20Ding&fontSize=55&fontColor=ffffff&fontAlignY=45" alt="Jiahao (Alaric) Ding" width="100%"/>
 
 </div>
 
