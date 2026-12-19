@@ -4,19 +4,13 @@
 
 </div>
 
-**Cross-border e-commerce · Data analytics · AI automation**
+**Python · Retail analytics · Machine learning**
 
 [View my portfolio](https://chulo121.github.io/jiahao/) · [Explore my analytics projects](https://github.com/Chulo121/ecommerce-data-analysis)
 
-### About me
-
-I study economics at New York University, with minors in computer science and mathematics. My work at TikTok Shop, POIZON Global, and Euromonitor International has focused on how merchants choose products for new markets, manage listings, and understand local pricing.
-
-I’m especially interested in how AI can help merchants maintain accurate product catalogs. At POIZON Global, I built a workflow to extract product details from retailer websites and check them against the source pages. I’m exploring how AI agents can automate information gathering and data processing for e-commerce teams.
-
 ### E-commerce analytics projects
 
-These [Python projects](https://github.com/Chulo121/ecommerce-data-analysis) explore retail sales, customer behavior, and product reviews.
+How do shopping patterns vary across stores? Which customers are likely to redeem a coupon? These Python projects explore those questions using retail transactions, campaign data, and product reviews.
 
 | Focus | Projects | Methods |
 | --- | --- | --- |
