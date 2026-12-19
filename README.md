@@ -1,47 +1,42 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:38BDF8&height=200&section=header&text=Steven%20Ding&fontSize=55&fontColor=ffffff&fontAlignY=45" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:38BDF8&height=200&section=header&text=Jiahao%20%28Steven%29%20Ding&fontSize=55&fontColor=ffffff&fontAlignY=45" alt="Jiahao (Steven) Ding" width="100%"/>
 
 </div>
 
-探索电商与 AI 的应用 · Exploring the use of e-commerce and AI
+**Cross-border e-commerce · Data analytics · AI automation**
 
-### 🛍️ 关于我
+[View my portfolio](https://chulo121.github.io/jiahao/) · [Explore my analytics projects](https://github.com/Chulo121/ecommerce-data-analysis)
 
-🎓 小白一枚，关注AI与跨境电商的交叉应用。
+### About me
 
-🔍 对电商行业有浓厚兴趣，注重从数据中提炼洞察，并将分析结果转化为实际业务价值。
+I study economics at New York University, with minors in computer science and mathematics. My work at TikTok Shop, POIZON Global, and Euromonitor International has focused on how merchants choose products for new markets, manage listings, and understand local pricing.
 
-💻 持续探索 AI Agent、工作流自动化与工具集成，关注大语言模型在信息获取、数据处理及业务流程优化中的应用。
+I’m especially interested in how AI can help merchants maintain accurate product catalogs. At POIZON Global, I built a workflow to extract product details from retailer websites and check them against the source pages. I’m exploring how AI agents can automate information gathering and data processing for e-commerce teams.
 
-📚 这里主要记录技术实践和一些之前练手的项目，欢迎交流。
+### E-commerce analytics projects
 
-📁过去学习项目： **[ecommerce-data-analysis](https://github.com/Chulo121/ecommerce-data-analysis)**
+These [Python projects](https://github.com/Chulo121/ecommerce-data-analysis) explore retail sales, customer behavior, and product reviews.
 
-<br/>
+| Focus | Projects | Methods |
+| --- | --- | --- |
+| Sales and market analysis | Supermarket sales, Tmall Singles’ Day beauty sales, and spending on maternity and baby products | Pivot tables, pandas, Matplotlib, and Pyecharts |
+| Customer segmentation | Uniqlo store and customer segments, advertising campaign performance | K-means clustering and geographic visualization |
+| Review analysis | Customer sentiment in JD.com product reviews | Chinese word segmentation, keyword extraction, and word clouds |
+| Predictive modeling | Coupon redemption on Tmall and consumer spending on Xiaohongshu | Logistic regression, linear regression, and model evaluation |
 
-### 📂 电商分析项目地图
-
-| 方向 | 对应项目 | 关键方法 |
-|---|---|---|
-| 🛒 销售 / 市场分析 | 超市销售数据分析、天猫双十一美妆分析、母婴市场消费分析 | 数据透视、Pandas、Matplotlib / Pyecharts |
-| 👥 用户分群 | 优衣库门店 & 顾客分组、广告投放效果分析 | KMeans 聚类、地图可视化 |
-| 💬 文本 / 情感分析 | 京东评论情感分析 | 中文分词、关键词提取、词云 |
-| 🤖 预测建模 | 天猫优惠券使用预测、小红书消费金额预测 | 逻辑回归、线性回归、模型评估优化 |
-
-<br/>
-
-### 🧰 技术栈
+### Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pyecharts-E8384F?style=for-the-badge&logo=echarts&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jieba-00A65A?style=for-the-badge&logo=googleanalytics&logoColor=white"/>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white"/>
+  <img alt="Pyecharts" src="https://img.shields.io/badge/Pyecharts-E8384F?style=for-the-badge&logo=echarts&logoColor=white"/>
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+  <img alt="Jieba" src="https://img.shields.io/badge/Jieba-00A65A?style=for-the-badge&logoColor=white"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:0EA5E9&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:0EA5E9&height=100&section=footer" alt="" width="100%"/>
+
