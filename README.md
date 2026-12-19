@@ -14,8 +14,6 @@ I’m interested in how merchants use data to decide which products to offer in 
 
 I’m exploring how AI agents can connect large language models with data analysis tools to automate parts of that work. I’m particularly interested in extracting product attributes from multilingual listings, comparing similar products across marketplaces, and identifying recurring themes in customer reviews.
 
-I use GitHub to document technical experiments and share earlier projects. If you’re working on similar questions, I’d be glad to compare approaches.
-
 ### 📂 E-commerce analytics projects
 
 [Browse the project repository](https://github.com/Chulo121/ecommerce-data-analysis)
